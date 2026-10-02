@@ -75,6 +75,7 @@ install_info(){
     lshw \
     ncdu \
     btop \
+    dysk \
     bpytop \
     hwinfo \
     lsscsi \
