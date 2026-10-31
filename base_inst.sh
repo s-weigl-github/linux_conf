@@ -98,6 +98,7 @@ install_dev_tools(){
   #
   apt-get install -y \
     git \
+    tig \
     gcc \
     g++ \
     flex \
